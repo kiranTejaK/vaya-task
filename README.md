@@ -1,8 +1,6 @@
 # Vaya PHP Task
 
-This is a time-boxed PHP + MySQL implementation based on the given assignment.
-
-The focus was on completing secure authentication correctly and starting the product module within the 4-hour limit.
+This is a PHP + MySQL implementation based on the given assignment.
 
 ---
 
